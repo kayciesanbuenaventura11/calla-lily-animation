@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    background: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.flower-container {
+    width: 600px;
+    max-width: 95vw;
+    filter: drop-shadow(0 20px 60px rgba(255, 235, 59, 0.08));
+}
+
+svg {
+    width: 100%;
+    height: auto;
+}
+
+/* ===== STEMS ===== */
+.stem {
+    fill: none;
+    stroke: #2e7d32;
+    stroke-width: 14;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.85;
+    filter: drop-shadow(0 2px 8px rgba(46, 125, 50, 0.2));
+}
+
+/* ===== LEAVES ===== */
+.leaf {
+    fill: #388e3c;
+    opacity: 0.7;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.15));
+}
+
+.leaf-left {
+    fill: #2e7d32;
+    opacity: 0.6;
+}
+
+.leaf-right {
+    fill: #43a047;
+    opacity: 0.65;
+}
+
+.leaf-bottom {
+    fill: #1b5e20;
+    opacity: 0.5;
+}
+
+/* ===== SPATHE (White to Yellow Gradient) ===== */
+.spathe {
+    stroke: rgba(255, 235, 59, 0.15);
+    stroke-width: 0.5;
+    filter: drop-shadow(0 8px 30px rgba(255, 235, 59, 0.12));
+    transition: all 0.3s ease;
+}
+
+/* ===== SPATHE CURL ===== */
+.spathe-curl {
+    filter: blur(1px);
+}
+
+/* ===== VEIN LINES ===== */
+.vein {
+    fill: none;
+    stroke: rgba(255, 235, 59, 0.15);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    opacity: 0.6;
+}
+
+/* ===== SPADIX (Golden Yellow Center) ===== */
+.spadix {
+    filter: drop-shadow(0 0 20px rgba(255, 235, 59, 0.2));
+    transition: all 0.3s ease;
+}
+
+/* ===== FLORETS (Tiny dots on spadix) ===== */
+.floret {
+    fill: #fff9c4;
+    opacity: 0.7;
+}
+
+/* ===== POLLEN PARTICLES ===== */
+.pollen {
+    fill: #ffeb3b;
+    filter: drop-shadow(0 0 8px rgba(255, 235, 59, 0.3));
+    animation: floatPollen 6s ease-in-out infinite;
+}
+
+/* ===== FLOWER GROUPS ===== */
+.flower-group {
+    transform-origin: center;
+    cursor: pointer;
+}
+
+/* ===== HOVER EFFECT ===== */
+.flower-group:hover .spathe {
+    filter: drop-shadow(0 8px 40px rgba(255, 235, 59, 0.3));
+    transition: all 0.4s ease;
+}
+
+.flower-group:hover .spadix {
+    filter: drop-shadow(0 0 40px rgba(255, 235, 59, 0.5));
+    transition: all 0.4s ease;
+}
+
+/* ===== ANIMATIONS ===== */
+
+/* Pollen floating */
+@keyframes floatPollen {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.4;
+    }
+    25% {
+        transform: translate(8px, -12px) scale(1.1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: translate(-5px, -20px) scale(0.9);
+        opacity: 0.5;
+    }
+    75% {
+        transform: translate(10px, -8px) scale(1.05);
+        opacity: 0.6;
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+    .flower-container {
+        width: 100vw;
+        transform: scale(0.85);
+    }
+}
+
+@media (max-width: 480px) {
+    .flower-container {
+        transform: scale(0.6);
+    }
+}

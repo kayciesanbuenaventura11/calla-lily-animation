@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soft White & Yellow Calla Lily Bouquet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flower-container">
+    <svg viewBox="0 0 600 800" id="flowerSVG">
+        
+        <!-- ===== STEMS ===== -->
+        <!-- Center stem -->
+        <path d="M300 780 C280 600, 270 450, 300 160" class="stem"/>
+        <!-- Right stem -->
+        <path d="M320 780 C330 600, 350 450, 430 320" class="stem"/>
+        <!-- Left stem -->
+        <path d="M280 780 C290 620, 300 500, 120 280" class="stem"/>
+        <!-- Center-bottom stem -->
+        <path d="M300 780 C290 650, 280 550, 250 260" class="stem"/>
+        <!-- Bottom-left stem -->
+        <path d="M290 780 C285 650, 270 550, 150 440" class="stem"/>
+
+        <!-- ===== LEAVES ===== -->
+        <path d="M260 600 C200 520, 140 480, 100 520 C80 540, 90 570, 120 580 C160 590, 200 580, 260 600" 
+              class="leaf leaf-left"/>
+        <path d="M340 580 C400 500, 460 460, 500 500 C520 520, 510 550, 480 560 C440 570, 400 560, 340 580" 
+              class="leaf leaf-right"/>
+        <path d="M280 650 C240 600, 200 580, 170 610 C150 630, 160 650, 190 660 C230 670, 260 650, 280 650" 
+              class="leaf leaf-bottom"/>
+
+        <!-- ===== FLOWER 1: TOP CENTER ===== -->
+        <g transform="translate(300,80)" class="flower-group" data-index="0">
+            <g class="flower-content">
+                <defs>
+                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="30%" stop-color="#fffcf0"/>
+                        <stop offset="55%" stop-color="#fff9c4"/>
+                        <stop offset="80%" stop-color="#fff176"/>
+                        <stop offset="100%" stop-color="#ffd54f"/>
+                    </linearGradient>
+                    <radialGradient id="spadix1" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#fff9c4"/>
+                        <stop offset="50%" stop-color="#ffeb3b"/>
+                        <stop offset="100%" stop-color="#f9a825"/>
+                    </radialGradient>
+                </defs>
+                
+                <path d="M0 0 C140 -50, 200 50, 140 140 C90 220, -10 220, -60 140 C-120 60, -100 20, 0 0"
+                      class="spathe" fill="url(#grad1)"/>
+                
+                <path d="M110 40 C140 30, 160 50, 150 80 C145 95, 130 100, 120 90"
+                      class="spathe-curl" fill="#fff9c4" opacity="0.6"/>
+                
+                <path d="M20 30 C30 80, 40 130, 30 180" class="vein"/>
+                <path d="M50 20 C60 70, 70 120, 60 170" class="vein"/>
+                <path d="M80 25 C90 65, 95 110, 85 160" class="vein"/>
+                
+                <ellipse cx="50" cy="95" rx="14" ry="55" class="spadix" fill="url(#spadix1)"/>
+                <circle cx="45" cy="70" r="2" class="floret"/>
+                <circle cx="55" cy="80" r="2" class="floret"/>
+                <circle cx="48" cy="95" r="2" class="floret"/>
+                <circle cx="52" cy="110" r="2" class="floret"/>
+                <circle cx="50" cy="125" r="2" class="floret"/>
+            </g>
+        </g>
+
+        <!-- ===== FLOWER 2: LEFT ===== -->
+        <g transform="translate(120,220)" class="flower-group" data-index="1">
+            <g class="flower-content">
+                <defs>
+                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="30%" stop-color="#fffde7"/>
+                        <stop offset="60%" stop-color="#fff9c4"/>
+                        <stop offset="100%" stop-color="#ffd54f"/>
+                    </linearGradient>
+                    <radialGradient id="spadix2" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#fff9c4"/>
+                        <stop offset="50%" stop-color="#ffeb3b"/>
+                        <stop offset="100%" stop-color="#f9a825"/>
+                    </radialGradient>
+                </defs>
+                
+                <path d="M0 0 C120 -40, 170 50, 110 130 C60 200, -30 200, -70 130 C-120 60, -90 10, 0 0"
+                      class="spathe" fill="url(#grad2)"/>
+                
+                <path d="M20 30 C30 70, 35 110, 25 150" class="vein"/>
+                <path d="M50 25 C60 60, 65 100, 55 140" class="vein"/>
+                
+                <ellipse cx="40" cy="85" rx="12" ry="45" class="spadix" fill="url(#spadix2)"/>
+                <circle cx="38" cy="65" r="2" class="floret"/>
+                <circle cx="42" cy="80" r="2" class="floret"/>
+                <circle cx="40" cy="100" r="2" class="floret"/>
+            </g>
+        </g>
+
+        <!-- ===== FLOWER 3: RIGHT ===== -->
+        <g transform="translate(430,260)" class="flower-group" data-index="2">
+            <g class="flower-content">
+                <defs>
+                    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="25%" stop-color="#fffcf0"/>
+                        <stop offset="55%" stop-color="#fff9c4"/>
+                        <stop offset="100%" stop-color="#ffd54f"/>
+                    </linearGradient>
+                    <radialGradient id="spadix3" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#fff9c4"/>
+                        <stop offset="50%" stop-color="#ffeb3b"/>
+                        <stop offset="100%" stop-color="#f9a825"/>
+                    </radialGradient>
+                </defs>
+                
+                <path d="M0 0 C120 -40, 180 40, 130 120 C80 190, -10 180, -50 120 C-90 60, -70 10, 0 0"
+                      class="spathe" fill="url(#grad3)"/>
+                
+                <path d="M20 25 C30 65, 35 105, 25 145" class="vein"/>
+                <path d="M55 20 C65 55, 70 95, 60 135" class="vein"/>
+                
+                <ellipse cx="45" cy="85" rx="12" ry="45" class="spadix" fill="url(#spadix3)"/>
+                <circle cx="42" cy="65" r="2" class="floret"/>
+                <circle cx="48" cy="85" r="2" class="floret"/>
+                <circle cx="45" cy="105" r="2" class="floret"/>
+            </g>
+        </g>
+
+        <!-- ===== FLOWER 4: CENTER BOTTOM ===== -->
+        <g transform="translate(250,180)" class="flower-group" data-index="3">
+            <g class="flower-content">
+                <defs>
+                    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="20%" stop-color="#fffde7"/>
+                        <stop offset="50%" stop-color="#fff59d"/>
+                        <stop offset="100%" stop-color="#ffd54f"/>
+                    </linearGradient>
+                    <radialGradient id="spadix4" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#fff9c4"/>
+                        <stop offset="50%" stop-color="#ffeb3b"/>
+                        <stop offset="100%" stop-color="#f9a825"/>
+                    </radialGradient>
+                </defs>
+                
+                <path d="M0 0 C130 -45, 190 60, 130 150 C80 230, -20 220, -60 140 C-100 70, -70 10, 0 0"
+                      class="spathe" fill="url(#grad4)"/>
+                
+                <path d="M25 30 C35 80, 40 140, 30 180" class="vein"/>
+                <path d="M60 25 C70 70, 75 130, 65 170" class="vein"/>
+                
+                <ellipse cx="55" cy="100" rx="14" ry="50" class="spadix" fill="url(#spadix4)"/>
+                <circle cx="52" cy="80" r="2" class="floret"/>
+                <circle cx="58" cy="95" r="2" class="floret"/>
+                <circle cx="55" cy="115" r="2" class="floret"/>
+            </g>
+        </g>
+
+        <!-- ===== FLOWER 5: BOTTOM LEFT ===== -->
+        <g transform="translate(150,380)" class="flower-group" data-index="4">
+            <g class="flower-content">
+                <defs>
+                    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="30%" stop-color="#fffde7"/>
+                        <stop offset="60%" stop-color="#fff9c4"/>
+                        <stop offset="100%" stop-color="#ffd54f"/>
+                    </linearGradient>
+                    <radialGradient id="spadix5" cx="50%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#fff9c4"/>
+                        <stop offset="50%" stop-color="#ffeb3b"/>
+                        <stop offset="100%" stop-color="#f9a825"/>
+                    </radialGradient>
+                </defs>
+                
+                <path d="M0 0 C110 -35, 150 45, 100 110 C50 180, -30 170, -60 110 C-100 50, -70 0, 0 0"
+                      class="spathe" fill="url(#grad5)"/>
+                
+                <path d="M20 20 C30 60, 35 95, 25 130" class="vein"/>
+                <path d="M50 15 C60 50, 65 85, 55 120" class="vein"/>
+                
+                <ellipse cx="35" cy="75" rx="10" ry="38" class="spadix" fill="url(#spadix5)"/>
+                <circle cx="33" cy="60" r="2" class="floret"/>
+                <circle cx="37" cy="75" r="2" class="floret"/>
+                <circle cx="35" cy="90" r="2" class="floret"/>
+            </g>
+        </g>
+
+        <!-- ===== POLLEN PARTICLES ===== -->
+        <circle cx="280" cy="100" r="3" class="pollen"/>
+        <circle cx="350" cy="80" r="2" class="pollen"/>
+        <circle cx="200" cy="200" r="2.5" class="pollen"/>
+        <circle cx="400" cy="230" r="2" class="pollen"/>
+        <circle cx="320" cy="160" r="3" class="pollen"/>
+        <circle cx="160" cy="350" r="2" class="pollen"/>
+        <circle cx="450" cy="300" r="2.5" class="pollen"/>
+
+    </svg>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
